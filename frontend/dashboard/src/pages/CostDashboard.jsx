@@ -133,7 +133,7 @@ const CostDashboard = ({ userId }) => {
               <ArrowLeft size={20} />
               <span className="font-semibold">Back</span>
             </button>
-            <h1 className="text-3xl font-bold text-gray-800">💰 Cost Monitoring</h1>
+            <h1 className="text-3xl font-bold text-gray-800">Cost Monitoring</h1>
           </div>
           
           <button
