@@ -9,3 +9,13 @@ npm-debug.log*
 .DS_Store
 *.md
 !README.md
+
+.env.*
+
+**/.env
+
+**/.env.*
+
+.git
+
+*.log
