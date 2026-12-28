@@ -5,6 +5,7 @@ services:
       dockerfile: Dockerfile
     container_name: cloudops-user-service
     restart: unless-stopped
+    init: true
     ports:
       - "3001:3001"
     environment:
@@ -27,6 +28,7 @@ services:
       dockerfile: Dockerfile
     container_name: cloudops-monitoring-service
     restart: unless-stopped
+    init: true
     ports:
       - "3002:3002"
     environment:
@@ -51,6 +53,7 @@ services:
       dockerfile: Dockerfile
     container_name: cloudops-api-gateway
     restart: unless-stopped
+    init: true
     ports:
       - "3003:3003"
     environment:
@@ -78,6 +81,7 @@ services:
       dockerfile: Dockerfile
     container_name: cloudops-frontend
     restart: unless-stopped
+    init: true
     ports:
       - "3004:3004"
     depends_on:
