@@ -1,13 +1,25 @@
+# CloudOps360
 
-## CloudOps360
+A full-stack cloud infrastructure monitoring dashboard designed using a scalable microservices architecture.
 
-A personal copy of our team CloudDashboard project, maintained
-with permission from the project team.
+**Portfolio update:** 28 December 2026
 
-Original team repository:
-https://github.com/AkshatPandey-2004/CloudDashboard
+## Technology Stack
 
-Original contributor attribution is preserved in the Git history.
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- Docker
+- Docker Compose
 
-## Portfolio Update
-Personal repository prepared on 28 December 2026 with secure environment configuration.
+## Architecture
+
+- API Gateway
+- User Service
+- Monitoring Service
+- Frontend Dashboard
+
+## Getting Started
+
+Configure the environment variables using `.env.example` before starting the application with Docker Compose.
